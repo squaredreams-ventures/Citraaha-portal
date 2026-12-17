@@ -1,0 +1,8 @@
+{
+  "name": "Citraaha",
+  "description": "Citraaha — 100% freshly squeezed orange juice crafted with hygienic GMR airport-ready extraction, orchard-fresh sourcing, and zero compromise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
